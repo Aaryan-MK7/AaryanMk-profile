@@ -16,7 +16,7 @@
       });
       document.querySelector("#project-category").textContent = project.dataset.category;
       document.querySelector("#project-caption").textContent = project.dataset.caption;
-      document.querySelector("#project-counter").textContent = `${String(index + 1).padStart(2, "0")} / 06`;
+      document.querySelector("#project-counter").textContent = `${String(index + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
     });
   });
 
