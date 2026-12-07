@@ -8,6 +8,7 @@ published through GitHub Pages.
 
 ## Project overview
 
+- A focused introduction and featured Ripple preview before the experience list.
 - Experience, projects, about, and contact sections.
 - Expandable project panels with synchronized SVG diagrams, categories, captions,
   and project counters.
@@ -62,6 +63,9 @@ under the production `/AaryanMk-profile/` path.
 ### Content, experience, and résumé
 
 - Edit page content in `index.html`.
+- Keep the hero's featured project, development status, concept sketch, and link
+  consistent with its entry in the project list. The Ripple link targets its
+  summary's `project-ripple` ID; JavaScript opens and synchronizes that panel.
 - Keep the biography, experience dates, project status, contact links, résumé,
   page description, social metadata, and structured Person data consistent.
 - Replace the résumé at its existing path, or update every link if renaming it.
@@ -122,6 +126,9 @@ git --no-pager diff --check
 Then review the site in a browser:
 
 - Open every project and verify its diagram, caption, category, and counter.
+- Follow the featured Ripple link and load `#project-ripple` directly; both should
+  open Ripple and synchronize its diagram. Without JavaScript, the link should
+  still reach its keyboard-operable project summary.
 - Check navigation, back-to-top, résumé, contact, and external project links.
 - Verify portrait and link hover effects without relying on them for navigation.
 - Confirm that music starts only after pressing Play and produces sound.

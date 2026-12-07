@@ -5,20 +5,42 @@
 
   const projects = [...document.querySelectorAll(".project")];
   const artworks = [...document.querySelectorAll("[data-art]")];
+
+  function syncProject(project, index) {
+    projects.forEach((other) => {
+      if (other !== project) other.open = false;
+    });
+    artworks.forEach((art) => {
+      art.toggleAttribute("hidden", art.dataset.art !== project.dataset.project);
+    });
+    document.querySelector("#project-category").textContent = project.dataset.category;
+    document.querySelector("#project-caption").textContent = project.dataset.caption;
+    document.querySelector("#project-counter").textContent = `${String(index + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
+  }
+
   projects.forEach((project, index) => {
     project.addEventListener("toggle", () => {
       if (!project.open) return;
-      projects.forEach((other) => {
-        if (other !== project) other.open = false;
-      });
-      artworks.forEach((art) => {
-        art.toggleAttribute("hidden", art.dataset.art !== project.dataset.project);
-      });
-      document.querySelector("#project-category").textContent = project.dataset.category;
-      document.querySelector("#project-caption").textContent = project.dataset.caption;
-      document.querySelector("#project-counter").textContent = `${String(index + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
+      syncProject(project, index);
     });
   });
+
+  function openLinkedProject(hash) {
+    const target = document.getElementById(hash.slice(1));
+    const project = target?.closest(".project");
+    if (!project) return;
+    project.open = true;
+    syncProject(project, projects.indexOf(project));
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener("click", (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      openLinkedProject(link.hash);
+    });
+  });
+  addEventListener("hashchange", () => openLinkedProject(location.hash));
+  openLinkedProject(location.hash);
 
   const audio = document.querySelector("#soundtrack-audio");
   const controls = document.querySelector("#audio-controls");
