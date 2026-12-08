@@ -14,6 +14,8 @@ See the [changelog](CHANGELOG.md) for completed updates and deployment verificat
 - Experience, projects, about, and contact sections.
 - Expandable project panels with synchronized SVG diagrams, categories, captions,
   and project counters.
+- Consistent architecture-style concept diagrams for all six projects, showing
+  their core components and connections rather than product logos.
 - Portrait hover effects and responsive desktop/mobile layouts.
 - A fixed background-music player with play/pause, desktop seeking, volume,
   mute/unmute, looping, loading feedback, and retry behavior.
@@ -67,7 +69,7 @@ under the production `/AaryanMk-profile/` path.
 ### Content, experience, and résumé
 
 - Edit page content in `index.html`.
-- Keep the hero's featured project, development status, concept sketch, and link
+- Keep the hero's featured project, optional status label, concept sketch, and link
   consistent with its entry in the project list. The Ripple link targets its
   summary's `project-ripple` ID; JavaScript opens and synchronizes that panel.
 - Keep the biography, experience dates, project status, contact links, résumé,
@@ -83,7 +85,7 @@ under the production `/AaryanMk-profile/` path.
 1. Add or update a `<details class="project">` panel and its corresponding SVG.
 2. Match the panel's unique `data-project` value to the SVG's `data-art` value.
 3. Set `data-category`, `data-caption`, the project number, description, stack,
-   status, and repository link.
+   optional status label, and repository link.
 4. Update the navigation's displayed project count and the initial
    `#project-counter` value.
 5. Keep the initially open panel, visible SVG, category, caption, and counter

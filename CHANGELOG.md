@@ -2,6 +2,16 @@
 
 Completed portfolio updates and deployment verification. Dates are in UTC.
 
+## 2026-12-08 — Project diagrams and README consistency
+
+- Replaced the Ripple, Crimson, Bridge, and Ticketjack illustrations with
+  architecture-style concept diagrams consistent with Neuron and Nexus.
+- Updated each illustration's caption and Ripple's initial caption. Existing
+  project links, descriptions, and the featured Ripple preview are preserved.
+- Removed Ripple's remaining “In development” label from the separate GitHub
+  profile README to match the website.
+- Clarified that project status labels are optional in the maintenance guide.
+
 ## 2026-12-08 — Ripple status
 
 - Removed the “In development” label from Ripple's featured introduction and
