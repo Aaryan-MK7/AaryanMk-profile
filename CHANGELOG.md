@@ -2,6 +2,13 @@
 
 Completed portfolio updates and deployment verification. Dates are in UTC.
 
+## 2026-12-08 — Ripple status
+
+- Removed the “In development” label from Ripple's featured introduction and
+  project panel on the portfolio website.
+- Preserved Ripple's description, repository link, and featured placement.
+  Other project statuses are unchanged.
+
 ## 2026-12-08 — Repository links
 
 - Created public repositories for [Neuron](https://github.com/Aaryan-MK7/Neuron)
