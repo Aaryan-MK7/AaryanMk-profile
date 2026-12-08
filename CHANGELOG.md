@@ -2,6 +2,15 @@
 
 Completed portfolio updates and deployment verification. Dates are in UTC.
 
+## 2026-12-08 — Repository links
+
+- Created public repositories for [Neuron](https://github.com/Aaryan-MK7/Neuron)
+  and [Nexus](https://github.com/Aaryan-MK7/Nexus) on 2026-12-08.
+- Added repository links to both website project panels and the GitHub profile
+  README.
+- Retained the planned-product status: repository creation does not imply an
+  implemented or released product.
+
 ## 2026-12-08 — Neuron and Nexus portfolio update
 
 ### Added
@@ -32,8 +41,8 @@ Completed portfolio updates and deployment verification. Dates are in UTC.
 Neuron and Nexus are presented as **planned standalone, open-source products**,
 not released software. Their listed capabilities and stacks describe intended
 work; no benchmark results or completed implementations are claimed. Neither
-entry has a repository link because no repository was available to link at the
-time of publication.
+entry included a repository link in this initial publication because no
+repository was available to link at that time.
 
 ### Published
 
