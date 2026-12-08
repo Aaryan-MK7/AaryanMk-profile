@@ -6,6 +6,8 @@ published through GitHub Pages.
 
 **[Visit the live portfolio](https://aaryan-mk7.github.io/AaryanMk-profile/)**
 
+See the [changelog](CHANGELOG.md) for completed updates and deployment verification.
+
 ## Project overview
 
 - A focused introduction and featured Ripple preview before the experience list.
@@ -41,6 +43,8 @@ optional for checking JavaScript syntax.
   GitHub Pages deployment.
 - [.nojekyll](.nojekyll) — static-hosting marker.
 - `README.md` — project overview and maintenance instructions.
+- [CHANGELOG.md](CHANGELOG.md) — completed updates, deployment references, and
+  verification scope.
 
 Keep private documents, credentials, local backups, and temporary review artifacts
 out of the tracked repository. The deployment packages the repository root.
