@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141513">
-  <meta name="description" content="Aaryan Muku — software engineer and Computing Science student at the University of Alberta. Selected work in developer tools, intelligent systems, and product engineering.">
+  <meta name="description" content="Aaryan Muku — software engineer and Computing Science student at the University of Alberta. Developer infrastructure, AI inference, and distributed computing.">
   <meta property="og:title" content="Aaryan Muku — Selected work">
   <meta property="og:description" content="Software, systems, and a little experimentation. A personal index of projects and experience.">
   <meta property="og:type" content="website">
@@ -33,7 +33,7 @@
     <span class="header-note">A personal corner of the internet</span>
     <nav aria-label="Main navigation">
       <a href="#experience">Experience</a>
-      <a href="#work">Projects <sup>05</sup></a>
+      <a href="#work">Projects <sup>06</sup></a>
       <a href="#about">About</a>
       <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
     </nav>
@@ -44,7 +44,7 @@
       <p class="micro"><i class="square" aria-hidden="true"></i> Software engineer / CS @ UAlberta</p>
       <div class="intro-row">
         <h1 id="intro-title">AARYAN MUKU<span class="accent">.</span></h1>
-        <p class="intro-description">I build tools for understanding code, connecting knowledge, and making systems easier to change.</p>
+        <p class="intro-description">I build developer infrastructure, with a focus on code intelligence, AI inference, and distributed computing.</p>
       </div>
       <article class="featured-project" aria-labelledby="featured-title">
         <div class="featured-copy">
@@ -93,24 +93,13 @@
       <div class="section-label micro"><span>02 / Projects</span><span>Built & in progress</span></div>
       <header class="section-heading">
         <h2 id="work-title">Selected <em>projects.</em></h2>
-        <p>Open a project to explore the idea.<br>Each diagram illustrates how it works.</p>
+        <p>Open a project to explore the idea.<br>Concept diagrams show the intended architecture.</p>
       </header>
       <div class="work-layout">
         <figure class="project-view" aria-label="Illustrations of the selected projects">
-          <div class="project-view-head micro"><span id="project-category">Intelligent tools</span><span id="project-counter">01 / 05</span></div>
+          <div class="project-view-head micro"><span id="project-category">Developer infrastructure</span><span id="project-counter">01 / 06</span></div>
           <div class="project-artboard">
-            <svg class="project-art" data-art="packet" viewBox="0 0 480 400" fill="none" aria-hidden="true">
-              <g class="diagram-lines" stroke="currentColor">
-                <path d="M43 95h88v100H43zM43 210h88v100H43zM350 150h88v100h-88z"/>
-                <path d="M62 118h50m-50 14h38m-38 14h45m-45 90h50m-50 14h38m-38 14h45M369 173h50m-50 14h38m-38 14h45"/>
-                <path d="M131 145h39v55h38m-77 60h39v-60m102 0h78" stroke-dasharray="3 5"/>
-              </g>
-              <path d="m240 123 67 39v77l-67 38-67-38v-77z" fill="var(--accent)" stroke="var(--accent)"/>
-              <path d="m173 162 67 38 67-38m-67 38v77m-34-134 67 38" stroke="var(--ink)" stroke-width="1.5"/>
-              <circle cx="170" cy="200" r="4" fill="var(--accent)"/>
-              <g class="diagram-text"><text x="43" y="76">SCATTERED INPUTS</text><text x="350" y="280">ONE PACKET</text><text x="203" y="332">GATHER → CONNECT</text></g>
-            </svg>
-            <svg class="project-art" data-art="ripple" viewBox="0 0 480 400" fill="none" aria-hidden="true" hidden>
+            <svg class="project-art" data-art="ripple" viewBox="0 0 480 400" fill="none" aria-hidden="true">
               <g stroke="currentColor" class="diagram-lines">
                 <circle cx="240" cy="200" r="48"/><circle cx="240" cy="200" r="90"/><circle cx="240" cy="200" r="135"/>
                 <path d="M240 65v270M105 200h270m-231-96 192 192m0-192L144 296" stroke-dasharray="3 5"/>
@@ -118,43 +107,69 @@
               <g fill="var(--accent)"><circle cx="240" cy="200" r="16"/><circle cx="240" cy="110" r="8"/><circle cx="335" cy="295" r="8"/><circle cx="105" cy="200" r="8"/><circle cx="273" cy="166" r="6"/></g>
               <g class="diagram-text"><text x="40" y="46">CHANGE HAS A RADIUS.</text><text x="300" y="365">FOLLOW THE EFFECT.</text></g>
             </svg>
+            <svg class="project-art" data-art="neuron" viewBox="0 0 480 400" fill="none" aria-hidden="true" hidden>
+              <g class="diagram-lines" stroke="currentColor">
+                <rect x="35" y="170" width="85" height="60" rx="6"/><rect x="175" y="150" width="110" height="100" rx="6"/>
+                <rect x="350" y="85" width="95" height="60" rx="6"/><rect x="350" y="170" width="95" height="60" rx="6"/><rect x="350" y="255" width="95" height="60" rx="6"/>
+                <path d="M120 200h55m110 0h35V115h30m-30 85h30m-30 0v85h30"/>
+                <path d="M397 315v25H230v-90" stroke-dasharray="4 6"/>
+              </g>
+              <path d="M120 200h55m110 0h65" stroke="var(--accent)" stroke-width="3"/>
+              <g fill="var(--accent)"><circle cx="148" cy="200" r="5"/><circle cx="320" cy="200" r="5"/></g>
+              <g class="diagram-text"><text x="30" y="46">OBSERVE. ROUTE. OPTIMIZE.</text><text x="48" y="203">REQUESTS</text><text x="198" y="195">INFERENCE</text><text x="204" y="210">GATEWAY</text><text x="369" y="119">WORKER A</text><text x="369" y="204">WORKER B</text><text x="369" y="289">WORKER C</text><text x="245" y="333">TELEMETRY</text><text x="303" y="368">INFERENCE / 02</text></g>
+            </svg>
+            <svg class="project-art" data-art="nexus" viewBox="0 0 480 400" fill="none" aria-hidden="true" hidden>
+              <g class="diagram-lines" stroke="currentColor">
+                <rect x="170" y="85" width="140" height="70" rx="6"/>
+                <rect x="35" y="240" width="110" height="75" rx="6"/><rect x="185" y="240" width="110" height="75" rx="6"/><rect x="335" y="240" width="110" height="75" rx="6"/>
+                <path d="M240 155v45H90v40m150-40v40m0-40h150v40"/>
+                <path d="M90 315v25h300v-25m-150 0v25" stroke-dasharray="4 6"/>
+              </g>
+              <path d="M240 155v45H90v40m150-40v40m0-40h150v40" stroke="var(--accent)" stroke-width="2"/>
+              <g fill="var(--accent)"><rect x="55" y="258" width="12" height="12"/><rect x="75" y="258" width="12" height="12"/><rect x="205" y="258" width="12" height="12"/><rect x="225" y="258" width="12" height="12"/><rect x="355" y="258" width="12" height="12"/><rect x="375" y="258" width="12" height="12"/></g>
+              <g class="diagram-text"><text x="30" y="46">YOUR MACHINES. ONE CLUSTER.</text><text x="190" y="124">CONTROL PLANE</text><text x="65" y="297">LAPTOP</text><text x="211" y="297">DESKTOP</text><text x="365" y="297">SERVER</text><text x="148" y="368">INDEPENDENT TASKS / SHARED RESOURCES</text></g>
+            </svg>
             <svg class="project-art" data-art="crimson" viewBox="0 0 480 400" fill="none" aria-hidden="true" hidden>
               <g stroke="currentColor" class="diagram-lines"><path d="m240 200-125-70 40 160 85-90 130 55-50-145-80 90m-125-70 205-20m-165 180 215-35"/><circle cx="240" cy="200" r="65" stroke-dasharray="3 5"/></g>
               <g fill="var(--accent)"><circle cx="240" cy="200" r="29"/><circle cx="115" cy="130" r="15"/><circle cx="155" cy="290" r="20"/><circle cx="320" cy="110" r="22"/><circle cx="370" cy="255" r="16"/></g>
-              <g class="diagram-text"><text x="30" y="46">PEOPLE, CONNECTED.</text><text x="303" y="368">COMMUNITY / 03</text></g>
+              <g class="diagram-text"><text x="30" y="46">PEOPLE, CONNECTED.</text><text x="303" y="368">COMMUNITY / 04</text></g>
             </svg>
             <svg class="project-art" data-art="bridge" viewBox="0 0 480 400" fill="none" aria-hidden="true" hidden>
               <g stroke="currentColor" class="diagram-lines"><path d="M65 300V120h65v180m220 0V120h65v180M65 200h350M98 120q142 190 284 0M98 120v180m284-180v180M150 175v125m50-90v90m40-80v80m40-90v90m50-125v125"/><path d="M35 300h410" stroke-dasharray="3 5"/></g>
               <path d="M65 200h350" stroke="var(--accent)" stroke-width="5"/><g fill="var(--accent)"><rect x="60" y="110" width="75" height="10"/><rect x="345" y="110" width="75" height="10"/></g>
-              <g class="diagram-text"><text x="30" y="46">KNOWLEDGE SHOULDN'T BE AN ISLAND.</text><text x="303" y="368">CONNECT / 04</text></g>
+              <g class="diagram-text"><text x="30" y="46">KNOWLEDGE SHOULDN'T BE AN ISLAND.</text><text x="303" y="368">CONNECT / 05</text></g>
             </svg>
             <svg class="project-art" data-art="ticketjack" viewBox="0 0 480 400" fill="none" aria-hidden="true" hidden>
-              <g transform="rotate(-12 240 200)"><path d="M85 120h310v55a25 25 0 0 0 0 50v55H85v-55a25 25 0 0 0 0-50z" stroke="currentColor"/><path d="M305 120v160" stroke="currentColor" stroke-dasharray="4 6"/><path d="M125 160h135m-135 20h95m-95 20h110" stroke="var(--accent)" stroke-width="5"/><path d="M130 235v20m8-20v20m5-20v20m9-20v20m5-20v20m12-20v20m5-20v20m6-20v20m10-20v20m5-20v20m8-20v20m6-20v20" stroke="currentColor"/><text class="ticket-number" x="334" y="223">05</text></g>
+              <g transform="rotate(-12 240 200)"><path d="M85 120h310v55a25 25 0 0 0 0 50v55H85v-55a25 25 0 0 0 0-50z" stroke="currentColor"/><path d="M305 120v160" stroke="currentColor" stroke-dasharray="4 6"/><path d="M125 160h135m-135 20h95m-95 20h110" stroke="var(--accent)" stroke-width="5"/><path d="M130 235v20m8-20v20m5-20v20m9-20v20m5-20v20m12-20v20m5-20v20m6-20v20m10-20v20m5-20v20m8-20v20m6-20v20" stroke="currentColor"/><text class="ticket-number" x="334" y="223">06</text></g>
               <g class="diagram-text"><text x="30" y="46">LESS FRICTION. MORE SHOWING UP.</text><text x="308" y="368">ADMIT / ONE</text></g>
             </svg>
           </div>
-          <figcaption><span class="micro">Concept diagram</span><span id="project-caption">Scattered documents are gathered into a single knowledge packet.</span></figcaption>
+          <figcaption><span class="micro">Concept diagram</span><span id="project-caption">A code change at the center propagates through connected dependencies.</span></figcaption>
         </figure>
 
         <div class="project-index">
-          <details class="project" data-project="packet" data-category="Intelligent tools" data-caption="Scattered documents are gathered into a single knowledge packet." open>
-            <summary><span class="project-number">01</span><span class="project-name">Packet</span><span class="project-kind">Knowledge</span><span class="project-plus" aria-hidden="true">+</span></summary>
-            <div class="project-body"><p>Multi-agent layer that assembles scattered documents into unified knowledge packets.</p><p class="stack">Python / FastAPI / RAG</p><div class="project-meta"><span>In development</span><a href="https://github.com/Aaryan-MK7/Packet" target="_blank" rel="noreferrer">Explore repository ↗</a></div></div>
-          </details>
-          <details class="project" data-project="ripple" data-category="Developer tooling" data-caption="A code change at the center propagates through connected dependencies.">
-            <summary id="project-ripple"><span class="project-number">02</span><span class="project-name">Ripple</span><span class="project-kind">Dependencies</span><span class="project-plus" aria-hidden="true">+</span></summary>
+          <details class="project" data-project="ripple" data-category="Developer infrastructure" data-caption="A code change at the center propagates through connected dependencies." open>
+            <summary id="project-ripple"><span class="project-number">01</span><span class="project-name">Ripple</span><span class="project-kind">Dependencies</span><span class="project-plus" aria-hidden="true">+</span></summary>
             <div class="project-body"><p>Maps code, data, services, and dependencies to propagate changes safely.</p><p class="stack">MCP / RAG / Git</p><div class="project-meta"><span>In development</span><a href="https://github.com/Aaryan-MK7/Ripple" target="_blank" rel="noreferrer">Explore repository ↗</a></div></div>
           </details>
+          <details class="project" data-project="neuron" data-category="AI inference infrastructure" data-caption="An inference gateway routes requests to model workers, using telemetry to inform placement.">
+            <summary id="project-neuron"><span class="project-number">02</span><span class="project-name">Neuron</span><span class="project-kind">Inference</span><span class="project-plus" aria-hidden="true">+</span></summary>
+            <div class="project-body"><p>Intelligent, observable AI inference infrastructure. A planned self-hosted, open-source platform for connecting inference runtimes, routing requests, and optimizing latency, throughput, and cache reuse with live GPU telemetry.</p><p class="stack">Planned: Go / llama.cpp / vLLM / OpenTelemetry / React</p><div class="project-meta"><span>Planned · Standalone product</span></div></div>
+          </details>
+          <details class="project" data-project="nexus" data-category="Distributed computing infrastructure" data-caption="A control plane schedules independent tasks across trusted machines and tracks their execution.">
+            <summary id="project-nexus"><span class="project-number">03</span><span class="project-name">Nexus</span><span class="project-kind">Computing</span><span class="project-plus" aria-hidden="true">+</span></summary>
+            <div class="project-body"><p>Personal distributed computing. A planned open-source platform that connects trusted machines into one private cluster, with resource-aware scheduling, independent task execution, failure recovery, and distributed observability.</p><p class="stack">Planned: Go / gRPC / SQLite / OpenTelemetry / React</p><div class="project-meta"><span>Planned · Standalone product</span></div></div>
+          </details>
           <details class="project" data-project="crimson" data-category="Social platforms" data-caption="People and their connections form a shared community.">
-            <summary><span class="project-number">03</span><span class="project-name">Crimson</span><span class="project-kind">Community</span><span class="project-plus" aria-hidden="true">+</span></summary>
+            <summary><span class="project-number">04</span><span class="project-name">Crimson</span><span class="project-kind">Community</span><span class="project-plus" aria-hidden="true">+</span></summary>
             <div class="project-body"><p>Community-powered social platform built with Django and PostgreSQL.</p><p class="stack">Django / REST / PostgreSQL</p><div class="project-meta"><span>Shipped</span><a href="https://github.com/Aaryan-MK7/Crimson" target="_blank" rel="noreferrer">Explore repository ↗</a></div></div>
           </details>
           <details class="project" data-project="bridge" data-category="Team tools" data-caption="A shared documentation layer connects teams with their knowledge.">
-            <summary><span class="project-number">04</span><span class="project-name">Bridge</span><span class="project-kind">Documentation</span><span class="project-plus" aria-hidden="true">+</span></summary>
+            <summary><span class="project-number">05</span><span class="project-name">Bridge</span><span class="project-kind">Documentation</span><span class="project-plus" aria-hidden="true">+</span></summary>
             <div class="project-body"><p>Internal documentation bridge for teams.</p><p class="stack">React / Node / MongoDB</p><div class="project-meta"><span>Shipped</span><a href="https://github.com/Aaryan-MK7/Bridge" target="_blank" rel="noreferrer">Explore repository ↗</a></div></div>
           </details>
           <details class="project" data-project="ticketjack" data-category="Mobile experiences" data-caption="An event booking becomes a ticket ready for admission.">
-            <summary><span class="project-number">05</span><span class="project-name">Ticketjack</span><span class="project-kind">Events</span><span class="project-plus" aria-hidden="true">+</span></summary>
+            <summary><span class="project-number">06</span><span class="project-name">Ticketjack</span><span class="project-kind">Events</span><span class="project-plus" aria-hidden="true">+</span></summary>
             <div class="project-body"><p>Full-stack Android event-booking application.</p><p class="stack">Android / Firebase / Kotlin</p><div class="project-meta"><span>Shipped</span><a href="https://github.com/Aaryan-MK7/Ticketjack" target="_blank" rel="noreferrer">Explore repository ↗</a></div></div>
           </details>
         </div>
@@ -173,7 +188,7 @@
             <span class="micro">Hello, I'm Aaryan.</span>
             <h2 id="about-title">Behind<br>the <em>screen.</em></h2>
             <p>I'm studying Computing Science at the University of Alberta, specializing in CS and building across software engineering and machine learning.</p>
-            <p>My projects explore how we organize knowledge, understand code, and keep systems reliable. My internships have taken me through BMO, ARO Robotics, and Naukri.</p>
+            <p>My infrastructure focus spans Ripple for code intelligence, Neuron for AI inference, and Nexus for distributed computing. I'm working toward independently usable, open-source developer products. My internships have taken me through BMO, ARO Robotics, and Naukri.</p>
             <a class="underlined-link" href="assets/Aaryan_Muku_Resume.pdf" target="_blank" rel="noreferrer">The résumé version <span aria-hidden="true">↗</span></a>
           </div>
         </div>
