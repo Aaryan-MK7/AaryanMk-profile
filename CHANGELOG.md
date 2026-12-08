@@ -2,6 +2,17 @@
 
 Completed portfolio updates and deployment verification. Dates are in UTC.
 
+## 2026-12-08 — Development statuses and Ripple live site
+
+- Changed Neuron and Nexus from “Planned” to “In development” on the website
+  and GitHub profile README. Removed “Planned” prefixes from their descriptions
+  and stack labels while retaining in-progress wording for product goals.
+- Added Ripple's verified [live site](https://aaryan-mk7.github.io/Ripple/) and
+  availability badge to the profile README, matching the other project links.
+- Identified the Ripple deployment as documentation and setup guides, not a
+  hosted workbench. Ripple's project entry remains free of a development label.
+- Removed the developer-infrastructure sentence from the website introduction.
+
 ## 2026-12-08 — Project diagrams and README consistency
 
 - Replaced the Ripple, Crimson, Bridge, and Ticketjack illustrations with
